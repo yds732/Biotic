@@ -1,5 +1,7 @@
-<img src="assets/icon.svg" width="64" height="64" alt="">
+**GCSE Biology Website**
 
-# middle-school-biology
+Made with scans of my old notes. Covers all syllabus' both animal and non-animal biology.
 
-Created in [T3 Code](https://t3.codes).
+There are notes, cover and recall buttons, animations, as well as practice questions and past paper question.
+
+
